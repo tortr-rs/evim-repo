@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><title>evim package repository</title></head>
+<body>
+<h1>evim package repository</h1>
+<h2>Ubuntu/Debian (apt)</h2>
+<pre>
+curl -fsSL https://tortr-rs.github.io/evim-repo/public.key | sudo gpg --dearmor -o /usr/share/keyrings/evim.gpg
+echo "deb [signed-by=/usr/share/keyrings/evim.gpg] https://tortr-rs.github.io/evim-repo stable main" | sudo tee /etc/apt/sources.list.d/evim.list
+sudo apt update
+sudo apt install evim-editor
+</pre>
+<h2>Fedora/RHEL (dnf/yum)</h2>
+<pre>
+sudo tee /etc/yum.repos.d/evim.repo &lt;&lt;EOF
+[evim]
+name=EVim Editor Repository
+baseurl=https://tortr-rs.github.io/evim-repo/rpm
+enabled=1
+gpgcheck=1
+gpgkey=https://tortr-rs.github.io/evim-repo/public.key
+EOF
+sudo dnf install evim-editor
+</pre>
+<h2>Arch Linux (pacman)</h2>
+<pre>sudo pacman -U https://github.com/tortr-rs/Editor-VIM/releases/download/v1.0.0/evim-editor-1.0.0-1-any.pkg.tar.zst</pre>
+<h2>macOS (Homebrew)</h2>
+<pre>brew tap tortr-rs/evim && brew install evim-editor</pre>
+</body></html>

@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: evim-repo
+Label: evim-repo
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: EVim editor package repository
+MD5Sum:
+ 34402ea148c674d4b6f5165998b54239      765 main/binary-all/Packages
+ 2ba051ca488af6278449546819e69fe3      533 main/binary-all/Packages.gz
+SHA256:
+ 119aa79fda9f78d2eb8d2e48e85885d4162db56ca763961ae2fef1ece7b4f3b5      765 main/binary-all/Packages
+ 26dd7e9a1b1834eda69659fe8d76fae559727cbbc937cd51a9ef77c30d55cb75      533 main/binary-all/Packages.gz
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgdfv7QJxyRaQCX/aekcLw68dwdIFAmnk5O8ACgkQekcLw68d
+wdLheQ//R+/8OHunqyGPOdX/ZQtPmrlu3qO6DqUbyN9qfpctcCRKmzHumwQySeOu
+PiJkF7/U5NjG63PgjUHXlBwjGu9bhGtGkmdcDAWQU/U3q+AZuGFdlZ9K9YYpPb0P
+4lC2tu3yk5IaeADE1zoYPgSliTvbzUnnD024nFQmL9deHbsGIMy0BZXNh9kVVTFk
+KxKy834b/XacKiXmTlwKRLcqP6B9Qa8TTgRVj1jn9VI+uAPDWELTK2aoAx+BzIsd
+2AFJufWBxUDHnP/Ps4HB6SHwLAIcpSxsrq+d6B0Wlt6ksP3N/x0LR2FTObJq8vjC
+jQ4AhXYUYJZPJDPvm3B6ybe0lvuO9Lk1z4uufUKrGMT+H298PYdnLfXy/d/+/KHM
+1iyboLjo5/gX06DdUsiM6e18olsR4qWJrM4lYUaAJudPe+96uBewbzfLoqcVhiuc
+kjnX06U//kfVC7iCgfELdLcgPHXWHkN02YM/N0Plm2jKgqklypEvQ5ezPEKiif/7
+xqQhsJdowTyXkapBU/fp4DS+oJbH/YCMYQo757BhjOwN9fmrV+isOk+lHNOjaB2m
+tIlbehRnL9rWEENErjKJaAX662bPxZvRnycEiy7/8o1/SYF3i+bf2+m//bDPEPv2
+rIIu1oNkYm8rLMsmj7x/gepKF3HTBwBbBB0ZQY0qt+bIyYaFLxw=
+=SOEX
+-----END PGP SIGNATURE-----

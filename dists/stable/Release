@@ -1,0 +1,13 @@
+Origin: evim-repo
+Label: evim-repo
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: EVim editor package repository
+MD5Sum:
+ 34402ea148c674d4b6f5165998b54239      765 main/binary-all/Packages
+ 2ba051ca488af6278449546819e69fe3      533 main/binary-all/Packages.gz
+SHA256:
+ 119aa79fda9f78d2eb8d2e48e85885d4162db56ca763961ae2fef1ece7b4f3b5      765 main/binary-all/Packages
+ 26dd7e9a1b1834eda69659fe8d76fae559727cbbc937cd51a9ef77c30d55cb75      533 main/binary-all/Packages.gz

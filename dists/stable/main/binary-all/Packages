@@ -1,0 +1,19 @@
+Package: evim-editor
+Version: 1.0.0
+Architecture: all
+Maintainer: tortr-rs <https://github.com/tortr-rs>
+Depends: python3 (>= 3.8)
+Filename: pool/main/evim-editor_1.0.0_all.deb
+Size: 50612
+MD5sum: a65d61fc4a7faca83489c4d2afc7b48a
+SHA1: cc569a4a0b3ca3f72438c904e1eb4732e3fdbb35
+SHA256: 8df7e6c586d43f4da8a996a772d6524bc26944d28c047aa730a50db126394337
+Section: editors
+Priority: optional
+Homepage: https://github.com/tortr-rs/Editor-VIM
+Description: Modal CLI text editor with Vim keybindings
+ EVim is a feature-rich terminal text editor with Vim-style modal editing,
+ LSP support, plugin system, 24 color themes, syntax highlighting for 55+
+ languages, file explorer, integrated terminal, and more.
+
+dpkg-scanpackages: info: Wrote 1 entries to output Packages file.
